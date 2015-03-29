@@ -36,3 +36,7 @@ There are a few basic things that need to be able to be done:
 Other useful things include
 -labels along the trace to denote downhole depth
 -linegraphs or histogram representation of downhole data
+
+---
+
+##Data Structure##
