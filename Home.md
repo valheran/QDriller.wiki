@@ -44,3 +44,7 @@ The input data is simple to allow for wide compatibility. Drillhole data will be
 - **Collar File** a text file with one entry for each drillhole in the set, with its Easting, Northing Elevation (RL) and end of hole depth(EOH). This defines the location of the beginning of the  drillhole and the maximum depth drilled.*HoleID, Easting, Northing, EOH*
 - **Survey File** a text file with the downhole orientation survey data, with dip and azimuth data at periodic downhole depths. Holes without downhole survey data will still need this file, but will only have one entry (at the collar) of the initial setup orientation. *HoleID, Downhole depth, Dip, Azimuth*
 - **Data Files** text files that form the meat of the datasets. These can be many a varied, a can include any data which is defined by a downhole interval, such as assay data, geological logs, petrophysical measurements etc. The structure is rigid for the first three fields (HoleID, Downhole From, Dowhnhole To), and followed by any number of data columns *HoleID, From, To, Data1....DataN*
+
+---
+
+##Code Structure##
