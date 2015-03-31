@@ -48,3 +48,8 @@ The input data is simple to allow for wide compatibility. Drillhole data will be
 ---
 
 ##Code Structure##
+**qdriller.py** the core implentation/interface with QGIS. Largely left as is from the Plugin Builder. May be altered at a later point to setup menus etc
+
+**qdriller_dialog.py** Code for the actions triggered in the GUI and the support code for the GUI. 
+
+**qdriller_utilities.py** The real engine room. Where all the technical coding is stored to do all the calculations and useful functions that are the purpose of the plugin. These methods will be called from the *qdriller_dialog.py* code
